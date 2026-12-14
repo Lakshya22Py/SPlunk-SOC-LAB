@@ -14,6 +14,8 @@
 3. Seconds later PowerShell ran dozens of `appcmd.exe` commands. They listed the website folders and application pools, then requested each pool's `processmodel.username` and `processmodel.password`.
 4. Some responses were configuration errors that mentioned insufficient permissions, so the password theft may not have succeeded.
 
+![Incident 01 search results](screenshots/incident-01.png)
+
 ## Why it is malicious
 A web server process spawning encoded PowerShell, loading a hidden encrypted payload from Temp and then enumerating credentials is not normal IIS behaviour.
 
