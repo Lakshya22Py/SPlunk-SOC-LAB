@@ -26,9 +26,9 @@ Detection engineering and incident investigation in Splunk Enterprise, using pub
 | 4. Autostart registry keys | T1547.001 | 3 events |
 | 5. Event logs cleared | T1070.001 | 23 events |
 
-![Detection 1: suspicious PowerShell](screenshots/detection-1.png)
+![Detection 1: suspicious PowerShell](Screenshots/detection-1.png)
 
-![Incident 01: PowerShell launched by IIS](screenshots/incident-01.png)
+![Incident 01: PowerShell launched by IIS](Screenshots/incident-01.png)
 
 The other screenshots are in [detections.md](detections.md) and the incident reports.
 
