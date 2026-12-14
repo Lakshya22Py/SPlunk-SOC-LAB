@@ -4,7 +4,7 @@ All searches run on `index=soc_lab` with the time range set to All time. Sysmon 
 
 ## 1. Suspicious PowerShell (T1059.001)
 
-![Detection 1 results](screenshots/detection-1.png)
+![Detection 1 results](Screenshots/detection-1.png)
 
 ```
 index=soc_lab EventID=1 Image="*\\powershell.exe" (CommandLine="* -enc*" OR CommandLine="*-nop*" OR CommandLine="*hidden*" OR CommandLine="*DownloadString*")
@@ -14,7 +14,7 @@ index=soc_lab EventID=1 Image="*\\powershell.exe" (CommandLine="* -enc*" OR Comm
 
 ## 2. Scheduled task creation (T1053.005)
 
-![Detection 2 results](screenshots/detection-2.png)
+![Detection 2 results](Screenshots/detection-2.png)
 
 ```
 index=soc_lab EventID=1 Image="*\\schtasks.exe" CommandLine="*/create*"
@@ -24,7 +24,7 @@ index=soc_lab EventID=1 Image="*\\schtasks.exe" CommandLine="*/create*"
 
 ## 3. Suspicious access to LSASS (T1003.001)
 
-![Detection 3 results](screenshots/detection-3.png)
+![Detection 3 results](Screenshots/detection-3.png)
 
 ```
 index=soc_lab EventID=10 TargetImage="*\\lsass.exe" GrantedAccess IN ("0x001fffff","0x00001010","0x00001410","0x0000143a")
@@ -36,7 +36,7 @@ index=soc_lab EventID=10 TargetImage="*\\lsass.exe" GrantedAccess IN ("0x001ffff
 
 ## 4. Autostart registry keys (T1547.001)
 
-![Detection 4 results](screenshots/detection-4.png)
+![Detection 4 results](Screenshots/detection-4.png)
 
 ```
 index=soc_lab EventID=13 TargetObject="*\\CurrentVersion\\Run*"
@@ -46,7 +46,7 @@ index=soc_lab EventID=13 TargetObject="*\\CurrentVersion\\Run*"
 
 ## 5. Event logs cleared (T1070.001)
 
-![Detection 5 results](screenshots/detection-5.png)
+![Detection 5 results](Screenshots/detection-5.png)
 
 ```
 index=soc_lab ((EventID=1102 Channel="Security") OR (EventID=104 Channel="System"))
