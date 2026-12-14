@@ -21,6 +21,8 @@ All of this was started by `cmd.exe` processes whose parent was **`notepad.exe`*
 | 15:12:54 | `wmic process call create` runs the file from `\\?\GLOBALROOT\Device\HarddiskVolumeShadowCopy7\...`, a path inside the shadow copy |
 | 15:12:59 | `schtasks /create /sc minute /mo 1` creates task `eyNQLDvUSuvVPg` to run it every minute |
 
+![Incident 02 search results](Screenshots/incident-02.png)
+
 ## Why it is malicious
 - A shell launched by Notepad.
 - A fake system file name in Temp.
